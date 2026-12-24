@@ -118,7 +118,7 @@ export const portfolio: PortfolioConfig = {
     summaryLine2: 'Based in Visakhapatnam — open to Hyderabad & Remote roles.',
     location: 'Visakhapatnam, India',
     openTo: 'Open to Hyderabad & Remote',
-    email: 'uuui6680@gmail.com',
+    email: 'mdmujeeburrehaman93@gmail.com',
     phone: '+91 8919727123',
     phoneHref: 'tel:+918919727123',
     github: 'https://github.com/Sungoku-san',
