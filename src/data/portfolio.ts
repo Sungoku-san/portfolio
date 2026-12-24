@@ -84,7 +84,6 @@ export interface PortfolioConfig {
     summaryLine2: string;
     location: string;
     openTo: string;
-    statusText: string;
     email: string;
     phone: string;
     phoneHref: string;
@@ -119,7 +118,6 @@ export const portfolio: PortfolioConfig = {
     summaryLine2: 'Based in Visakhapatnam — open to Hyderabad & Remote roles.',
     location: 'Visakhapatnam, India',
     openTo: 'Open to Hyderabad & Remote',
-    statusText: 'Available for Cybersecurity / VAPT / AppSec Internships',
     email: 'uuui6680@gmail.com',
     phone: '+91 8919727123',
     phoneHref: 'tel:+918919727123',

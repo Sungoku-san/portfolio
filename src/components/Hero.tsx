@@ -26,27 +26,11 @@ export function Hero({ onSelectProject, onCopyEmail, emailCopied }: HeroProps) {
           transition={{ duration: 0.55, ease: EASE }}
           className="lg:col-span-7"
         >
-          {/* Live availability badge */}
-          <motion.div
-            initial={{ opacity: 0, y: 10 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.45, delay: 0.05, ease: EASE }}
-            className="mb-8 inline-flex max-w-full items-center gap-2.5 rounded-full border border-emerald-500/25 bg-emerald-500/[0.06] px-4 py-1.5 backdrop-blur-md"
-          >
-            <span className="relative flex h-2 w-2 shrink-0">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-65" />
-              <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-400 shadow-[0_0_8px_rgba(16,185,129,0.9)]" />
-            </span>
-            <span className="truncate font-mono text-[11px] font-medium tracking-tight text-emerald-300">
-              {portfolio.identity.statusText}
-            </span>
-          </motion.div>
-
           {/* Display Title with silver-to-ice-cyan gradient */}
           <motion.h1
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.55, delay: 0.1, ease: EASE }}
+            transition={{ duration: 0.55, delay: 0.05, ease: EASE }}
             className="bg-gradient-to-b from-white to-cyan-100/70 bg-clip-text font-display text-4xl font-bold leading-[1.03] tracking-[-0.04em] text-transparent sm:text-5xl lg:text-[3.65rem]"
           >
             {portfolio.identity.displayName}

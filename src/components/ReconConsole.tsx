@@ -126,7 +126,6 @@ export function ReconConsole({ onSelectProject, onCopyEmail }: ReconConsoleProps
               <span className="text-[#64748B]">loc:</span> {portfolio.identity.location} ·{' '}
               {portfolio.identity.openTo}
             </p>
-            <p className="text-emerald-400">status: {portfolio.identity.statusText}</p>
           </div>
         );
         break;
